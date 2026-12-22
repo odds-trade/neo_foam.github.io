@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NeoFoam | حلول الإسفنج والمراتب عالية الجودة</title>
+  <title>neo foam | حلول الإسفنج والمراتب عالية الجودة</title>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
@@ -23,6 +23,10 @@
       margin: 0;
       padding: 0;
       font-family: 'Cairo', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -45,4 +49,80 @@
       top: 0;
       background: rgba(24, 28, 32, 0.95);
       backdrop-filter: blur(8px);
-      z-index: 100
+      z-index: 100;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .logo-svg {
+      width: 44px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+
+    .logo-text {
+      font-size: 1.55rem;
+      font-weight: 800;
+      direction: ltr;
+      letter-spacing: -0.5px;
+    }
+
+    .logo-text span.neo { color: var(--green); }
+    .logo-text span.foam { color: var(--silver); }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--silver);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--green);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      text-align: center;
+      padding: 85px 20px 70px;
+      background: radial-gradient(circle at center, #222830 0%, var(--bg-dark) 72%);
+    }
+
+    .hero-logo-svg {
+      width: 210px;
+      max-width: 80%;
+      height: auto;
+      margin: 0 auto 22px auto;
+      display: block;
+    }
+
+    .hero h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: var(--green);
+      direction: ltr;
+      display: inline-block;
+    }
+
+    .hero p {
